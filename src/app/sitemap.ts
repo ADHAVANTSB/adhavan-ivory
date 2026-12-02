@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { getPortfolioData } from "@/data/portfolio";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const data = getPortfolioData();
   const lastModified = new Date();
@@ -13,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: new URL("/portfolio", data.site.url).toString(),
+      url: `${data.site.url}/portfolio`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,

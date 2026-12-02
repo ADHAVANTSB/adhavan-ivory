@@ -3,8 +3,8 @@ site:
   initials: AT
   language: en
   locale: en_US
-  url: https://github.com/ADHAVANTSB
-  repository: ""
+  url: https://adhavantsb.github.io/adhavan-ivory
+  repository: https://github.com/ADHAVANTSB/adhavan-ivory
   location: Chennai, India
   locationUrl: https://www.google.com/maps/place/Chennai
   description: Software engineer building enterprise applications, APIs, and cloud integrations from Chennai.
@@ -14,7 +14,7 @@ socialPreview:
   title: Adhavan T S B
   description: Software Engineer | .NET Full Stack Developer building enterprise applications and cloud solutions.
   eyebrow: Software Engineer · .NET Full Stack · Azure
-  footer: github.com/ADHAVANTSB
+  footer: adhavantsb.github.io/adhavan-ivory
   imageAlt: Social preview for Adhavan T S B's portfolio
   avatar: /portrait-placeholder.svg
   colors:

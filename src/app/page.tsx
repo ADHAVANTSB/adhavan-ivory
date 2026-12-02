@@ -6,15 +6,42 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getPortfolioData } from "@/data/portfolio";
 
+const data = getPortfolioData();
+
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
+  openGraph: {
+    title: data.socialPreview.title,
+    description: data.socialPreview.description,
+    siteName: data.site.name,
+    locale: data.site.locale,
+    type: "website",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: data.socialPreview.imageAlt,
+      },
+    ],
+  },
+  twitter: {
+    title: data.socialPreview.title,
+    description: data.socialPreview.description,
+    card: "summary_large_image",
+    images: ["/opengraph-image"],
+  },
 };
 
 const enter = (delay: number) =>
   ({ "--enter-delay": `${delay}ms` }) as React.CSSProperties;
 
 export default function HomePage() {
-  const data = getPortfolioData();
+  // Static export serves public assets under the GitHub Pages base path.
+  const avatarBasePath =
+    process.env.GITHUB_PAGES === "true"
+      ? new URL(data.site.url).pathname.replace(/\/$/, "")
+      : "";
 
   return (
     <>
@@ -70,7 +97,7 @@ export default function HomePage() {
               <div className="rounded-2xl border border-border bg-card p-2 shadow-[0_18px_40px_-28px_rgba(33,34,20,0.38)]">
                 <div className="overflow-hidden rounded-xl bg-secondary">
                   <Image
-                    src={data.site.avatar}
+                    src={`${avatarBasePath}${data.site.avatar}`}
                     alt={`Portrait of ${data.site.name}`}
                     width={960}
                     height={960}

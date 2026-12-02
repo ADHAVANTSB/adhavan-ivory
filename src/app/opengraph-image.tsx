@@ -4,6 +4,7 @@ import { ImageResponse } from "next/og";
 import { getPortfolioData } from "@/data/portfolio";
 
 export const runtime = "nodejs";
+export const dynamic = "force-static";
 
 const data = getPortfolioData();
 const preview = data.socialPreview;
