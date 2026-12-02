@@ -1,21 +1,21 @@
 site:
-  name: Your Name
-  initials: YN
+  name: Adhavan T S B
+  initials: AT
   language: en
   locale: en_US
-  url: https://example.com
-  repository: https://github.com/your-username/your-portfolio
-  location: Your City, Country
-  locationUrl: https://www.google.com/maps
-  description: Software engineer building thoughtful products and reliable systems.
+  url: https://github.com/ADHAVANTSB
+  repository: ""
+  location: Chennai, India
+  locationUrl: https://www.google.com/maps/place/Chennai
+  description: Software engineer building enterprise applications, APIs, and cloud integrations from Chennai.
   avatar: /portrait-placeholder.svg
 
 socialPreview:
-  title: Your Name
-  description: Software engineer building thoughtful products and reliable systems.
-  eyebrow: Software Engineer · Product · Technology
-  footer: example.com
-  imageAlt: Social preview for Your Name's portfolio
+  title: Adhavan T S B
+  description: Software Engineer | .NET Full Stack Developer building enterprise applications and cloud solutions.
+  eyebrow: Software Engineer · .NET Full Stack · Azure
+  footer: github.com/ADHAVANTSB
+  imageAlt: Social preview for Adhavan T S B's portfolio
   avatar: /portrait-placeholder.svg
   colors:
     background: "#FAF8EF"
@@ -33,9 +33,9 @@ navigation:
     href: /portfolio
 
 home:
-  eyebrow: Software Engineer · Product · Technology
-  headline: I build useful products and reliable software.
-  subheadline: Replace this sentence with a concise description of your focus and location.
+  eyebrow: Software Engineer · .NET Full Stack · Azure
+  headline: I build enterprise applications, APIs, and cloud solutions.
+  subheadline: 2+ years building enterprise apps with Angular, C#, ASP.NET Core, .NET 8, SQL Server, and Microsoft Azure.
   featuredSocials: [GitHub, LinkedIn, Email]
   portfolioCta:
     label: Open Portfolio
@@ -51,9 +51,11 @@ notFound:
 
 portfolio:
   metadataTitle: Portfolio
-  metadataDescription: Experience, projects, and background from Your Name.
-  headline: Products, systems, and engineering work.
-  intro: Replace this introduction with a focused summary of your professional profile.
+  metadataDescription: Experience, projects, and background from Adhavan T S B.
+  headline: Enterprise applications, APIs, and cloud integrations.
+  intro: >-
+    Software Engineer at TechStar Group. Building .NET APIs, Angular frontends,
+    and Azure integrations from Chennai.
   headerSocials: [GitHub, LinkedIn]
   experience:
     title: Experience
@@ -67,79 +69,130 @@ portfolio:
     title: Earlier work
 
 contact:
-  email: hello@example.com
+  email: adhavan955@gmail.com
   socials:
     - name: GitHub
-      url: https://github.com/your-username
+      url: https://github.com/ADHAVANTSB
     - name: LinkedIn
-      url: https://www.linkedin.com/in/your-username
-    - name: Website
-      url: https://example.com
+      url: https://www.linkedin.com/in/adhavan-tsb
+    - name: Phone
+      url: tel:+917358417698
     - name: Email
-      url: mailto:hello@example.com
+      url: mailto:adhavan955@gmail.com
 
 work:
-  - company: Example Company
-    url: https://example.com
-    location: Your City
-    title: Software Engineer
-    shortTitle: Software Engineer
-    start: Jan 2024
+  - company: TechStar Group
+    url: https://www.techstargroup.com/
+    location: Chennai
+    title: Software Engineer (.NET Full Stack Developer)
+    shortTitle: .NET Full Stack Developer
+    start: Dec 2024
     end: Present
-    description: Describe your responsibilities, the systems you built, and one measurable outcome.
-  - company: Previous Company
-    url: https://example.com
-    location: Remote
-    title: Junior Software Engineer
-    shortTitle: Junior Engineer
-    start: Jun 2022
-    end: Dec 2023
-    description: Summarize the most relevant contribution from this role in one or two sentences.
+    description: >-
+      Building Angular components and ASP.NET Core APIs for Carrington's patient appointment
+      booking system, with JWT authentication, Entity Framework Core, SQL Server, and Azure.
+      Also delivering internal enterprise applications and Business Intelligence & Power
+      Platform solutions.
+  - company: PALGenie Technologies
+    url: https://www.palgenie.com/
+    location: Chennai
+    title: GenAI Trainee
+    shortTitle: GenAI Trainee
+    start: May 2024
+    end: Nov 2024
+    description: >-
+      Built a secure dashboard authentication API with ASP.NET Core, JWT, and MySQL, plus a
+      document extraction API using Python, FastAPI, and Azure Form Recognizer.
 
 education:
-  - school: Example University
-    url: https://example.edu
-    degree: M.Sc. Computer Science
-    start: "2023"
-    end: "2025"
-    coursework: [Advanced Algorithms, Machine Learning, Distributed Systems]
-  - school: Example College
-    url: https://example.edu
-    degree: B.Sc. Software Engineering
-    start: "2018"
-    end: "2022"
+  - school: Velammal Institute of Technology
+    url: ""
+    degree: B.E. Computer Science and Engineering
+    start: "2020"
+    end: "2024"
     coursework: []
 
 projects:
-  - title: Project Alpha
-    url: https://github.com/your-username/project-alpha
-    date: "2025"
-    metric: 3×
+  - title: Carrington – Patient Appointment Booking
+    url: ""
+    date: "Present"
     description: >-
-      Explain the problem, your solution, and the result. Use **bold text** sparingly
-      to highlight a meaningful metric or technical achievement.
-    technologies: [Next.js, TypeScript, PostgreSQL]
+      Enterprise healthcare appointment booking platform built with Angular,
+      ASP.NET Core, .NET 8, Entity Framework Core, SQL Server, and Azure.
+    technologies: [Angular, ASP.NET Core, .NET 8, SQL Server, Azure]
+    links: []
+    image: ""
+  - title: Aval AI Assistant
+    url: https://github.com/ADHAVANTSB/aval-speak-listen-do
+    date: "2025–2026"
+    description: >-
+      Tamil and English voice assistant that listens, understands, and responds using AI.
+    technologies: [TypeScript, AI, Voice]
     links:
       - label: GitHub
-        url: https://github.com/your-username/project-alpha
+        url: https://github.com/ADHAVANTSB/aval-speak-listen-do
     image: ""
-  - title: Project Beta
+  - title: Document Extraction API
     url: ""
     date: "2024"
-    metric: 40%
-    description: Describe a second project that demonstrates a different part of your skill set.
-    technologies: [Python, Data Engineering, APIs]
+    description: >-
+      Document extraction API built with Python, FastAPI, and Azure Form Recognizer to
+      automate data capture with structured JSON responses.
+    technologies: [Python, FastAPI, Azure Form Recognizer, REST APIs]
+    links: []
+    image: ""
+  - title: Nakshatra
+    url: https://github.com/ADHAVANTSB/nakshatra-app
+    date: "2026"
+    description: >-
+      Interactive digital platform built with Angular and TypeScript.
+    technologies: [Angular, TypeScript]
+    links:
+      - label: GitHub
+        url: https://github.com/ADHAVANTSB/nakshatra-app
+    image: ""
+  - title: Business Intelligence & Power Platform
+    url: ""
+    date: "2025"
+    description: >-
+      Interactive dashboards and data models built with Microsoft Fabric, Power BI, and
+      SQL Server, plus Power Apps and Power Automate workflows.
+    technologies: [Microsoft Fabric, Power BI, SQL Server, Power Apps, Power Automate]
+    links: []
+    image: ""
+  - title: ADF to Microsoft Fabric Migration
+    url: ""
+    date: "2025"
+    description: >-
+      Data engineering migration moving Azure Data Factory pipelines to Microsoft Fabric.
+    technologies: [Azure Data Factory, Microsoft Fabric, Data Engineering]
     links: []
     image: ""
 
 openSource:
-  - title: Open source project
-    description: A short description of what it does and why it matters.
-    url: https://github.com/your-username/open-source-project
+  - title: AI Chocolate Shop
+    description: Python AI chatbot that helps customers explore and purchase chocolate products.
+    url: https://github.com/ADHAVANTSB/AI_chocolate_shop_chat_bot
+    date: "2022"
+  - title: Adhavan Portfolio GitHub Template
+    description: GitHub-inspired developer portfolio built with Next.js, React, and Tailwind CSS.
+    url: https://github.com/ADHAVANTSB/Adhavan-Portfolio-GitHubTemplate
+    date: "2026"
+  - title: 6MonthsTechStar
+    description: React, TypeScript, and Vite web project.
+    url: https://github.com/ADHAVANTSB/6MonthsTechStar
     date: "2025"
 
 earlierProjects:
-  - title: Early Project
-    url: https://github.com/your-username/early-project
-    date: "2022"
-    technologies: [React, Node.js]
+  - title: Sympo
+    url: https://github.com/ADHAVANTSB/sympo
+    date: "2024"
+    technologies: [HTML, CSS]
+  - title: Guess
+    url: https://github.com/ADHAVANTSB/guess.git.io
+    date: "2023"
+    technologies: [HTML, CSS, JavaScript]
+  - title: Remainder Sheet
+    url: https://github.com/ADHAVANTSB/remaindersheet.git.io
+    date: "2023"
+    technologies: [HTML, CSS, JavaScript]
